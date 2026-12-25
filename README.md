@@ -9,3 +9,6 @@
 - `.env.example`: example environment variables.
 - `.gitignore`: exclusions for local and generated files.
 - `requirements.txt`: Python dependencies.
+
+## Feature Branch
+- these are important because it allows programmers to test new features without effecting the functionality of the stable release in the main branch. 
