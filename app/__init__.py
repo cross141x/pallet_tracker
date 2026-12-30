@@ -25,8 +25,10 @@ def create_app(config_name="development"):
     migrate.init_app(app, db)
 
     from . import models  # noqa: F401
+    from .routes.auth import auth_bp
     from .routes.replens import replens_bp
 
+    app.register_blueprint(auth_bp)
     app.register_blueprint(replens_bp)
 
     return app
